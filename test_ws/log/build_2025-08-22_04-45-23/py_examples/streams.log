@@ -1,0 +1,60 @@
+[1.556s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/py_examples': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/py_examples build --build-base /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build install --record /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/install.log --single-version-externally-managed install_data
+[2.398s] running egg_info
+[2.399s] creating ../../../build/py_examples/py_examples.egg-info
+[2.400s] writing ../../../build/py_examples/py_examples.egg-info/PKG-INFO
+[2.401s] writing dependency_links to ../../../build/py_examples/py_examples.egg-info/dependency_links.txt
+[2.402s] writing entry points to ../../../build/py_examples/py_examples.egg-info/entry_points.txt
+[2.403s] writing requirements to ../../../build/py_examples/py_examples.egg-info/requires.txt
+[2.403s] writing top-level names to ../../../build/py_examples/py_examples.egg-info/top_level.txt
+[2.408s] writing manifest file '../../../build/py_examples/py_examples.egg-info/SOURCES.txt'
+[2.413s] reading manifest file '../../../build/py_examples/py_examples.egg-info/SOURCES.txt'
+[2.418s] adding license file 'LICENSE'
+[2.421s] writing manifest file '../../../build/py_examples/py_examples.egg-info/SOURCES.txt'
+[2.424s] running build
+[2.426s] running build_py
+[2.426s] creating /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build
+[2.426s] creating /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib
+[2.426s] creating /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.430s] copying py_examples/service_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.430s] copying py_examples/__init__.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.430s] copying py_examples/client_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.430s] copying py_examples/position_client.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.430s] copying py_examples/position_service.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.430s] copying py_examples/sub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.431s] copying py_examples/pub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples
+[2.433s] running install
+[2.437s] running install_lib
+[2.443s] creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.443s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/service_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.451s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/__init__.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.452s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/client_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.452s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/position_client.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.452s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/position_service.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.452s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/sub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.459s] copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/pub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples
+[2.459s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/service_py_example.py to service_py_example.cpython-310.pyc
+[2.466s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/__init__.py to __init__.cpython-310.pyc
+[2.466s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/client_py_example.py to client_py_example.cpython-310.pyc
+[2.468s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/position_client.py to position_client.cpython-310.pyc
+[2.471s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/position_service.py to position_service.cpython-310.pyc
+[2.472s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/sub.py to sub.cpython-310.pyc
+[2.472s] byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/pub.py to pub.cpython-310.pyc
+[2.477s] running install_data
+[2.480s] creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index
+[2.480s] creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index/resource_index
+[2.480s] creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index/resource_index/packages
+[2.483s] copying resource/py_examples -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index/resource_index/packages
+[2.483s] copying package.xml -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/py_examples
+[2.484s] creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/py_examples/launch
+[2.484s] copying launch/py_example_launch.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/py_examples/launch
+[2.484s] running install_egg_info
+[2.491s] Copying ../../../build/py_examples/py_examples.egg-info to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples-0.0.0-py3.10.egg-info
+[2.493s] running install_scripts
+[2.564s] Installing client script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples
+[2.566s] Installing pos_client script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples
+[2.571s] Installing pos_server script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples
+[2.571s] Installing publipy script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples
+[2.571s] Installing server script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples
+[2.571s] Installing subpy script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples
+[2.576s] writing list of installed files to '/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/install.log'
+[2.703s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/py_examples' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/py_examples build --build-base /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build install --record /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/install.log --single-version-externally-managed install_data

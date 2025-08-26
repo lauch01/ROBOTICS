@@ -1,0 +1,37 @@
+[0.357s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/test_move': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/test_move -DCMAKE_INSTALL_PREFIX=/home/astrolau/Documents/ROBOTICS/test_ws/install/test_move
+[0.471s] -- The C compiler identification is GNU 11.4.0
+[0.566s] -- The CXX compiler identification is GNU 11.4.0
+[0.578s] -- Detecting C compiler ABI info
+[0.668s] -- Detecting C compiler ABI info - done
+[0.674s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.674s] -- Detecting C compile features
+[0.675s] -- Detecting C compile features - done
+[0.678s] -- Detecting CXX compiler ABI info
+[0.781s] -- Detecting CXX compiler ABI info - done
+[0.791s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.791s] -- Detecting CXX compile features
+[0.791s] -- Detecting CXX compile features - done
+[0.793s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.036s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.203s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[1.204s]   By not providing "Findmoveit_ros_planning_interface.cmake" in
+[1.204s]   CMAKE_MODULE_PATH this project has asked CMake to find a package
+[1.204s]   configuration file provided by "moveit_ros_planning_interface", but CMake
+[1.204s]   did not find one.
+[1.204s] 
+[1.204s]   Could not find a package configuration file provided by
+[1.204s]   "moveit_ros_planning_interface" with any of the following names:
+[1.204s] 
+[1.204s]     moveit_ros_planning_interfaceConfig.cmake
+[1.204s]     moveit_ros_planning_interface-config.cmake
+[1.204s] 
+[1.204s]   Add the installation prefix of "moveit_ros_planning_interface" to
+[1.204s]   CMAKE_PREFIX_PATH or set "moveit_ros_planning_interface_DIR" to a directory
+[1.204s]   containing one of the above files.  If "moveit_ros_planning_interface"
+[1.205s]   provides a separate development package or SDK, be sure it has been
+[1.205s]   installed.
+[1.205s] 
+[1.205s] [0m
+[1.205s] -- Configuring incomplete, errors occurred!
+[1.205s] See also "/home/astrolau/Documents/ROBOTICS/test_ws/build/test_move/CMakeFiles/CMakeOutput.log".
+[1.242s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/test_move' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/test_move -DCMAKE_INSTALL_PREFIX=/home/astrolau/Documents/ROBOTICS/test_ws/install/test_move

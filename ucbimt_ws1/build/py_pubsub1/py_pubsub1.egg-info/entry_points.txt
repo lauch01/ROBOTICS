@@ -1,0 +1,8 @@
+[console_scripts]
+client = py_pubsub1.client:main
+publicador = py_pubsub1.pub_ang:main
+publicadorcito = py_pubsub1.pub:main
+server = py_pubsub1.server:main
+suscriptor = py_pubsub1.sub_ang:main
+suscriptorcito = py_pubsub1.sus:main
+

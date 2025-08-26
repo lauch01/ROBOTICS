@@ -1,0 +1,602 @@
+[0.000000] (-) TimerEvent: {}
+[0.000173] (cpp_examples) JobQueued: {'identifier': 'cpp_examples', 'dependencies': OrderedDict()}
+[0.000274] (custom_interface) JobQueued: {'identifier': 'custom_interface', 'dependencies': OrderedDict()}
+[0.000434] (py_examples) JobQueued: {'identifier': 'py_examples', 'dependencies': OrderedDict()}
+[0.000447] (cpp_examples) JobStarted: {'identifier': 'cpp_examples'}
+[0.004517] (custom_interface) JobStarted: {'identifier': 'custom_interface'}
+[0.006731] (py_examples) JobStarted: {'identifier': 'py_examples'}
+[0.011773] (cpp_examples) JobProgress: {'identifier': 'cpp_examples', 'progress': 'cmake'}
+[0.012341] (cpp_examples) JobProgress: {'identifier': 'cpp_examples', 'progress': 'build'}
+[0.012888] (cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples', '--', '-j8', '-l8'], 'cwd': '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'astrolau'), ('LC_TIME', 'es_BO.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('EMULATOR', '/home/astrolau/Android/Sdk/tools/emulator'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/astrolau'), ('OLDPWD', '/home/astrolau/Documents/ROBOTICS/test_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_BO.UTF-8'), ('MANAGERPID', '1753'), ('AVD', 'AstrobeeAndroidSim'), ('SYSTEMD_EXEC_PID', '2117'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4092'), ('DEBUGINFOD_URLS', 'https://debuginfod.ubuntu.com'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'astrolau'), ('JOURNAL_STREAM', '8:18817'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'astrolau'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/astrolau/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/astrolau-Predator-PT314-51s:@/tmp/.ICE-unix/1911,unix/astrolau-Predator-PT314-51s:/tmp/.ICE-unix/1911'), ('INVOCATION_ID', '50501c2014c740328ca949789a011be9'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_BO.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'es_BO.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4FFIB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_BO.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:e3272e46-0353-4c8b-9415-61b14524d154'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'es_BO.UTF-8'), ('LC_IDENTIFICATION', 'es_BO.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_BO.UTF-8'), ('LC_PAPER', 'es_BO.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('ANDROID_PATH', '/home/astrolau/astrobee_android')]), 'shell': False}
+[0.016500] (custom_interface) JobProgress: {'identifier': 'custom_interface', 'progress': 'cmake'}
+[0.017673] (custom_interface) JobProgress: {'identifier': 'custom_interface', 'progress': 'build'}
+[0.018074] (custom_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface', '--', '-j8', '-l8'], 'cwd': '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'astrolau'), ('LC_TIME', 'es_BO.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('EMULATOR', '/home/astrolau/Android/Sdk/tools/emulator'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/astrolau'), ('OLDPWD', '/home/astrolau/Documents/ROBOTICS/test_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_BO.UTF-8'), ('MANAGERPID', '1753'), ('AVD', 'AstrobeeAndroidSim'), ('SYSTEMD_EXEC_PID', '2117'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4092'), ('DEBUGINFOD_URLS', 'https://debuginfod.ubuntu.com'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'astrolau'), ('JOURNAL_STREAM', '8:18817'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'astrolau'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/astrolau/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/astrolau-Predator-PT314-51s:@/tmp/.ICE-unix/1911,unix/astrolau-Predator-PT314-51s:/tmp/.ICE-unix/1911'), ('INVOCATION_ID', '50501c2014c740328ca949789a011be9'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_BO.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'es_BO.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4FFIB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_BO.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:e3272e46-0353-4c8b-9415-61b14524d154'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'es_BO.UTF-8'), ('LC_IDENTIFICATION', 'es_BO.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_BO.UTF-8'), ('LC_PAPER', 'es_BO.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('ANDROID_PATH', '/home/astrolau/astrobee_android')]), 'shell': False}
+[0.097753] (custom_interface) StdoutLine: {'line': b'[  1%] Built target custom_interface__cpp\n'}
+[0.099509] (cpp_examples) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/pubsub.dir/src/pubsub.cpp.o\x1b[0m\n'}
+[0.101396] (-) TimerEvent: {}
+[0.101761] (cpp_examples) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/subscriber.dir/src/sub.cpp.o\x1b[0m\n'}
+[0.103739] (cpp_examples) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/pub_array.dir/src/pub_int_array.cpp.o\x1b[0m\n'}
+[0.104764] (cpp_examples) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/sub_custom.dir/src/custom_msg_sub.cpp.o\x1b[0m\n'}
+[0.104965] (cpp_examples) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/publisher.dir/src/pub.cpp.o\x1b[0m\n'}
+[0.105336] (custom_interface) StdoutLine: {'line': b'[ 12%] Built target custom_interface__rosidl_generator_c\n'}
+[0.110352] (cpp_examples) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/sub_array.dir/src/sub_int_array.cpp.o\x1b[0m\n'}
+[0.122132] (cpp_examples) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/pub_custom.dir/src/custom_msg_pub.cpp.o\x1b[0m\n'}
+[0.130908] (cpp_examples) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/server.dir/src/service_example.cpp.o\x1b[0m\n'}
+[0.146149] (custom_interface) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_custom_interface\n'}
+[0.191219] (custom_interface) StdoutLine: {'line': b'[ 23%] Built target custom_interface__rosidl_typesupport_introspection_cpp\n'}
+[0.198993] (custom_interface) StdoutLine: {'line': b'[ 34%] Built target custom_interface__rosidl_typesupport_cpp\n'}
+[0.201535] (-) TimerEvent: {}
+[0.223134] (custom_interface) StdoutLine: {'line': b'[ 45%] Built target custom_interface__rosidl_typesupport_introspection_c\n'}
+[0.243189] (custom_interface) StdoutLine: {'line': b'[ 56%] Built target custom_interface__rosidl_typesupport_fastrtps_cpp\n'}
+[0.246446] (custom_interface) StdoutLine: {'line': b'[ 67%] Built target custom_interface__rosidl_typesupport_c\n'}
+[0.255613] (custom_interface) StdoutLine: {'line': b'[ 78%] Built target custom_interface__rosidl_typesupport_fastrtps_c\n'}
+[0.302100] (-) TimerEvent: {}
+[0.319956] (custom_interface) StdoutLine: {'line': b'[ 78%] Built target custom_interface\n'}
+[0.391021] (custom_interface) StdoutLine: {'line': b'[ 80%] Built target custom_interface__py\n'}
+[0.405238] (-) TimerEvent: {}
+[0.483982] (custom_interface) StdoutLine: {'line': b'[ 89%] Built target custom_interface__rosidl_generator_py\n'}
+[0.505520] (-) TimerEvent: {}
+[0.541257] (custom_interface) StdoutLine: {'line': b'[ 92%] Built target custom_interface__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.564599] (custom_interface) StdoutLine: {'line': b'[ 96%] Built target custom_interface__rosidl_typesupport_introspection_c__pyext\n'}
+[0.569325] (custom_interface) StdoutLine: {'line': b'[100%] Built target custom_interface__rosidl_typesupport_c__pyext\n'}
+[0.605564] (-) TimerEvent: {}
+[0.638705] (custom_interface) StdoutLine: {'line': b'running egg_info\n'}
+[0.639174] (custom_interface) StdoutLine: {'line': b'writing custom_interface.egg-info/PKG-INFO\n'}
+[0.639360] (custom_interface) StdoutLine: {'line': b'writing dependency_links to custom_interface.egg-info/dependency_links.txt\n'}
+[0.639437] (custom_interface) StdoutLine: {'line': b'writing top-level names to custom_interface.egg-info/top_level.txt\n'}
+[0.643564] (custom_interface) StdoutLine: {'line': b"reading manifest file 'custom_interface.egg-info/SOURCES.txt'\n"}
+[0.648196] (custom_interface) StdoutLine: {'line': b"writing manifest file 'custom_interface.egg-info/SOURCES.txt'\n"}
+[0.705729] (-) TimerEvent: {}
+[0.728001] (custom_interface) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_custom_interface_egg\n'}
+[0.788116] (custom_interface) CommandEnded: {'returncode': 0}
+[0.822870] (custom_interface) JobProgress: {'identifier': 'custom_interface', 'progress': 'install'}
+[0.823030] (-) TimerEvent: {}
+[0.846948] (custom_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface'], 'cwd': '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'astrolau'), ('LC_TIME', 'es_BO.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('EMULATOR', '/home/astrolau/Android/Sdk/tools/emulator'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/astrolau'), ('OLDPWD', '/home/astrolau/Documents/ROBOTICS/test_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_BO.UTF-8'), ('MANAGERPID', '1753'), ('AVD', 'AstrobeeAndroidSim'), ('SYSTEMD_EXEC_PID', '2117'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4092'), ('DEBUGINFOD_URLS', 'https://debuginfod.ubuntu.com'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'astrolau'), ('JOURNAL_STREAM', '8:18817'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'astrolau'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/astrolau/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/astrolau-Predator-PT314-51s:@/tmp/.ICE-unix/1911,unix/astrolau-Predator-PT314-51s:/tmp/.ICE-unix/1911'), ('INVOCATION_ID', '50501c2014c740328ca949789a011be9'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_BO.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'es_BO.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4FFIB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_BO.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:e3272e46-0353-4c8b-9415-61b14524d154'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'es_BO.UTF-8'), ('LC_IDENTIFICATION', 'es_BO.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_BO.UTF-8'), ('LC_PAPER', 'es_BO.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('ANDROID_PATH', '/home/astrolau/astrobee_android')]), 'shell': False}
+[0.881374] (custom_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.885225] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/rosidl_interfaces/custom_interface\n'}
+[0.886800] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface\n'}
+[0.887129] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg\n'}
+[0.887470] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/num.h\n'}
+[0.887571] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail\n'}
+[0.892970] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__struct.h\n'}
+[0.893330] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__functions.c\n'}
+[0.893438] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__functions.c\n'}
+[0.893514] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__functions.h\n'}
+[0.893586] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.h\n'}
+[0.893661] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.h\n'}
+[0.893727] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__struct.h\n'}
+[0.895855] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__functions.h\n'}
+[0.896051] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.896140] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/sphere.h\n'}
+[0.896212] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv\n'}
+[0.896284] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/add_three_ints.h\n'}
+[0.896352] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail\n'}
+[0.896420] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__functions.c\n'}
+[0.896506] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__functions.c\n'}
+[0.897306] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__struct.h\n'}
+[0.897392] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__struct.h\n'}
+[0.897465] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.h\n'}
+[0.897533] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__functions.h\n'}
+[0.897600] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.h\n'}
+[0.897664] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__functions.h\n'}
+[0.897727] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/get_position.h\n'}
+[0.897798] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/library_path.sh\n'}
+[0.897868] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/library_path.dsv\n'}
+[0.897935] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_c.so\n'}
+[0.898003] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface\n'}
+[0.898066] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg\n'}
+[0.898140] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.898208] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail\n'}
+[0.898276] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_fastrtps_c.h\n'}
+[0.898342] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_fastrtps_c.h\n'}
+[0.898414] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv\n'}
+[0.898510] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail\n'}
+[0.898574] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_fastrtps_c.h\n'}
+[0.898640] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[0.898703] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_c.so\n'}
+[0.898767] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface\n'}
+[0.905464] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg\n'}
+[0.905704] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.909888] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/num.hpp\n'}
+[0.910132] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail\n'}
+[0.910232] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__traits.hpp\n'}
+[0.910322] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__builder.hpp\n'}
+[0.910393] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__builder.hpp\n'}
+[0.910459] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__struct.hpp\n'}
+[0.910524] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__struct.hpp\n'}
+[0.910588] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.hpp\n'}
+[0.910659] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.hpp\n'}
+[0.910726] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__traits.hpp\n'}
+[0.910798] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/sphere.hpp\n'}
+[0.910877] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv\n'}
+[0.910948] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/add_three_ints.hpp\n'}
+[0.911016] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail\n'}
+[0.911086] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__struct.hpp\n'}
+[0.911153] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__builder.hpp\n'}
+[0.911219] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__builder.hpp\n'}
+[0.911284] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.hpp\n'}
+[0.911345] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__traits.hpp\n'}
+[0.911406] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.hpp\n'}
+[0.911469] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__struct.hpp\n'}
+[0.911535] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__traits.hpp\n'}
+[0.911604] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/get_position.hpp\n'}
+[0.911670] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface\n'}
+[0.911737] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg\n'}
+[0.911814] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.911885] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail\n'}
+[0.911980] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.912061] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.912170] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/dds_fastrtps\n'}
+[0.912278] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv\n'}
+[0.912381] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail\n'}
+[0.912463] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.912541] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.912604] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/dds_fastrtps\n'}
+[0.916537] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.916675] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface\n'}
+[0.916748] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg\n'}
+[0.918442] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail\n'}
+[0.918577] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.c\n'}
+[0.918652] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.c\n'}
+[0.918732] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_introspection_c.h\n'}
+[0.918808] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_introspection_c.h\n'}
+[0.918889] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.918959] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv\n'}
+[0.919024] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail\n'}
+[0.919092] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_introspection_c.h\n'}
+[0.919163] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.c\n'}
+[0.919234] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.c\n'}
+[0.919302] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_introspection_c.h\n'}
+[0.919369] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_c.so\n'}
+[0.919434] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_c.so\n'}
+[0.919494] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface\n'}
+[0.919559] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg\n'}
+[0.919626] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail\n'}
+[0.919691] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.919765] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.919844] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.cpp\n'}
+[0.919911] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.cpp\n'}
+[0.919975] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv\n'}
+[0.920039] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail\n'}
+[0.920100] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.920164] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.cpp\n'}
+[0.920230] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.920296] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.cpp\n'}
+[0.920362] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_cpp.so\n'}
+[0.920431] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_cpp.so\n'}
+[0.920498] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/pythonpath.sh\n'}
+[0.920561] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/pythonpath.dsv\n'}
+[0.920642] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info\n'}
+[0.920716] (custom_interface) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.920793] (custom_interface) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.920902] (custom_interface) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.920999] (custom_interface) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.921066] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface\n'}
+[0.921139] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.921203] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/__init__.py\n'}
+[0.921268] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg\n'}
+[0.921329] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/__init__.py\n'}
+[0.921420] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_sphere_s.c\n'}
+[0.921485] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_num.py\n'}
+[0.921549] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_num_s.c\n'}
+[0.921637] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_sphere.py\n'}
+[0.921702] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_c.c\n'}
+[0.933846] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv\n'}
+[0.934141] (-) TimerEvent: {}
+[0.934344] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_get_position_s.c\n'}
+[0.934461] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_get_position.py\n'}
+[0.934526] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/__init__.py\n'}
+[0.934593] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_add_three_ints.py\n'}
+[0.934658] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_add_three_ints_s.c\n'}
+[0.934722] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.934794] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.934892] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.934961] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.935027] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/libcustom_interface__rosidl_generator_py.so\n'}
+[1.034258] (-) TimerEvent: {}
+[1.134696] (-) TimerEvent: {}
+[1.140557] (custom_interface) StdoutLine: {'line': b"Listing '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface'...\n"}
+[1.141082] (custom_interface) StdoutLine: {'line': b"Listing '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg'...\n"}
+[1.141220] (custom_interface) StdoutLine: {'line': b"Listing '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv'...\n"}
+[1.164679] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.165101] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.165187] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.165253] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_py.so\n'}
+[1.165468] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Num.idl\n'}
+[1.165938] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Sphere.idl\n'}
+[1.166086] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts.idl\n'}
+[1.171256] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition.idl\n'}
+[1.171538] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Num.msg\n'}
+[1.171630] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Sphere.msg\n'}
+[1.171718] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts.srv\n'}
+[1.171799] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts_Request.msg\n'}
+[1.171868] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts_Response.msg\n'}
+[1.171931] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition.srv\n'}
+[1.183174] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition_Request.msg\n'}
+[1.183887] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition_Response.msg\n'}
+[1.183975] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/package_run_dependencies/custom_interface\n'}
+[1.184048] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/parent_prefix_path/custom_interface\n'}
+[1.184115] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/ament_prefix_path.sh\n'}
+[1.184179] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/ament_prefix_path.dsv\n'}
+[1.184260] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/path.sh\n'}
+[1.184325] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/path.dsv\n'}
+[1.184389] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.bash\n'}
+[1.184452] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.sh\n'}
+[1.184512] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.zsh\n'}
+[1.184576] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.dsv\n'}
+[1.184637] (custom_interface) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/package.dsv\n'}
+[1.184705] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/packages/custom_interface\n'}
+[1.184769] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cExport.cmake\n'}
+[1.184847] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.184924] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.184990] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.189942] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cppExport.cmake\n'}
+[1.190277] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.190391] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.190502] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.190606] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.190694] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cExport.cmake\n'}
+[1.190843] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.190993] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.191103] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.191226] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cppExport.cmake\n'}
+[1.191305] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.191368] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_pyExport.cmake\n'}
+[1.191443] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.191534] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake-extras.cmake\n'}
+[1.191595] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.191664] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.191726] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.191802] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.191878] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.191935] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.191998] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interfaceConfig.cmake\n'}
+[1.192059] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interfaceConfig-version.cmake\n'}
+[1.192126] (custom_interface) StdoutLine: {'line': b'-- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/package.xml\n'}
+[1.226450] (custom_interface) CommandEnded: {'returncode': 0}
+[1.245240] (-) TimerEvent: {}
+[1.340567] (custom_interface) JobEnded: {'identifier': 'custom_interface', 'rc': 0}
+[1.345581] (-) TimerEvent: {}
+[1.447935] (-) TimerEvent: {}
+[1.552279] (-) TimerEvent: {}
+[1.556867] (py_examples) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/py_examples', 'build', '--build-base', '/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build', 'install', '--record', '/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/py_examples', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'astrolau', 'LC_TIME': 'es_BO.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'EMULATOR': '/home/astrolau/Android/Sdk/tools/emulator', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/astrolau', 'OLDPWD': '/home/astrolau/Documents/ROBOTICS/test_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'es_BO.UTF-8', 'MANAGERPID': '1753', 'AVD': 'AstrobeeAndroidSim', 'SYSTEMD_EXEC_PID': '2117', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4092', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/astrolau/Documents/ROBOTICS/test_ws/install:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'astrolau', 'JOURNAL_STREAM': '8:18817', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'astrolau', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/astrolau/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/astrolau-Predator-PT314-51s:@/tmp/.ICE-unix/1911,unix/astrolau-Predator-PT314-51s:/tmp/.ICE-unix/1911', 'INVOCATION_ID': '50501c2014c740328ca949789a011be9', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'es_BO.UTF-8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'es_BO.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.4FFIB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'es_BO.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:e3272e46-0353-4c8b-9415-61b14524d154', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'es_BO.UTF-8', 'LC_IDENTIFICATION': 'es_BO.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages:/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'es_BO.UTF-8', 'LC_PAPER': 'es_BO.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces', 'ANDROID_PATH': '/home/astrolau/astrobee_android'}, 'shell': False}
+[1.655998] (-) TimerEvent: {}
+[1.764996] (-) TimerEvent: {}
+[1.878385] (-) TimerEvent: {}
+[1.983880] (-) TimerEvent: {}
+[2.086854] (-) TimerEvent: {}
+[2.187330] (-) TimerEvent: {}
+[2.288703] (-) TimerEvent: {}
+[2.389336] (-) TimerEvent: {}
+[2.404086] (py_examples) StdoutLine: {'line': b'running egg_info\n'}
+[2.405997] (py_examples) StdoutLine: {'line': b'creating ../../../build/py_examples/py_examples.egg-info\n'}
+[2.407132] (py_examples) StdoutLine: {'line': b'writing ../../../build/py_examples/py_examples.egg-info/PKG-INFO\n'}
+[2.408214] (py_examples) StdoutLine: {'line': b'writing dependency_links to ../../../build/py_examples/py_examples.egg-info/dependency_links.txt\n'}
+[2.409239] (py_examples) StdoutLine: {'line': b'writing entry points to ../../../build/py_examples/py_examples.egg-info/entry_points.txt\n'}
+[2.409484] (py_examples) StdoutLine: {'line': b'writing requirements to ../../../build/py_examples/py_examples.egg-info/requires.txt\n'}
+[2.409646] (py_examples) StdoutLine: {'line': b'writing top-level names to ../../../build/py_examples/py_examples.egg-info/top_level.txt\n'}
+[2.414264] (py_examples) StdoutLine: {'line': b"writing manifest file '../../../build/py_examples/py_examples.egg-info/SOURCES.txt'\n"}
+[2.419758] (py_examples) StdoutLine: {'line': b"reading manifest file '../../../build/py_examples/py_examples.egg-info/SOURCES.txt'\n"}
+[2.424911] (py_examples) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[2.427462] (py_examples) StdoutLine: {'line': b"writing manifest file '../../../build/py_examples/py_examples.egg-info/SOURCES.txt'\n"}
+[2.430235] (py_examples) StdoutLine: {'line': b'running build\n'}
+[2.432136] (py_examples) StdoutLine: {'line': b'running build_py\n'}
+[2.432471] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build\n'}
+[2.432565] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib\n'}
+[2.432693] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.436650] (py_examples) StdoutLine: {'line': b'copying py_examples/service_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.436852] (py_examples) StdoutLine: {'line': b'copying py_examples/__init__.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.436932] (py_examples) StdoutLine: {'line': b'copying py_examples/client_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.437000] (py_examples) StdoutLine: {'line': b'copying py_examples/position_client.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.437068] (py_examples) StdoutLine: {'line': b'copying py_examples/position_service.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.437132] (py_examples) StdoutLine: {'line': b'copying py_examples/sub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.437877] (py_examples) StdoutLine: {'line': b'copying py_examples/pub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples\n'}
+[2.439956] (py_examples) StdoutLine: {'line': b'running install\n'}
+[2.443055] (py_examples) StdoutLine: {'line': b'running install_lib\n'}
+[2.449648] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.449876] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/service_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.457643] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/__init__.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.458479] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/client_py_example.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.458706] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/position_client.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.458871] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/position_service.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.459174] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/sub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.465019] (py_examples) StdoutLine: {'line': b'copying /home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/build/lib/py_examples/pub.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples\n'}
+[2.465577] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/service_py_example.py to service_py_example.cpython-310.pyc\n'}
+[2.472622] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/__init__.py to __init__.cpython-310.pyc\n'}
+[2.472960] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/client_py_example.py to client_py_example.cpython-310.pyc\n'}
+[2.473081] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/position_client.py to position_client.cpython-310.pyc\n'}
+[2.477908] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/position_service.py to position_service.cpython-310.pyc\n'}
+[2.478259] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/sub.py to sub.cpython-310.pyc\n'}
+[2.478380] (py_examples) StdoutLine: {'line': b'byte-compiling /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples/pub.py to pub.cpython-310.pyc\n'}
+[2.482003] (py_examples) StdoutLine: {'line': b'running install_data\n'}
+[2.486661] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index\n'}
+[2.486926] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index/resource_index\n'}
+[2.487031] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index/resource_index/packages\n'}
+[2.489882] (py_examples) StdoutLine: {'line': b'copying resource/py_examples -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/ament_index/resource_index/packages\n'}
+[2.490066] (-) TimerEvent: {}
+[2.490206] (py_examples) StdoutLine: {'line': b'copying package.xml -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/py_examples\n'}
+[2.490315] (py_examples) StdoutLine: {'line': b'creating /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/py_examples/launch\n'}
+[2.490385] (py_examples) StdoutLine: {'line': b'copying launch/py_example_launch.py -> /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/share/py_examples/launch\n'}
+[2.490455] (py_examples) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.497846] (py_examples) StdoutLine: {'line': b'Copying ../../../build/py_examples/py_examples.egg-info to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/python3.10/site-packages/py_examples-0.0.0-py3.10.egg-info\n'}
+[2.499688] (py_examples) StdoutLine: {'line': b'running install_scripts\n'}
+[2.570912] (py_examples) StdoutLine: {'line': b'Installing client script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples\n'}
+[2.572942] (py_examples) StdoutLine: {'line': b'Installing pos_client script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples\n'}
+[2.577291] (py_examples) StdoutLine: {'line': b'Installing pos_server script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples\n'}
+[2.577522] (py_examples) StdoutLine: {'line': b'Installing publipy script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples\n'}
+[2.577768] (py_examples) StdoutLine: {'line': b'Installing server script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples\n'}
+[2.578015] (py_examples) StdoutLine: {'line': b'Installing subpy script to /home/astrolau/Documents/ROBOTICS/test_ws/install/py_examples/lib/py_examples\n'}
+[2.582190] (py_examples) StdoutLine: {'line': b"writing list of installed files to '/home/astrolau/Documents/ROBOTICS/test_ws/build/py_examples/install.log'\n"}
+[2.590441] (-) TimerEvent: {}
+[2.694144] (-) TimerEvent: {}
+[2.708320] (py_examples) CommandEnded: {'returncode': 0}
+[2.722100] (py_examples) JobEnded: {'identifier': 'py_examples', 'rc': 0}
+[2.796012] (-) TimerEvent: {}
+[2.902216] (-) TimerEvent: {}
+[3.002730] (-) TimerEvent: {}
+[3.105888] (-) TimerEvent: {}
+[3.209137] (-) TimerEvent: {}
+[3.310027] (-) TimerEvent: {}
+[3.412864] (-) TimerEvent: {}
+[3.513764] (-) TimerEvent: {}
+[3.615879] (-) TimerEvent: {}
+[3.716329] (-) TimerEvent: {}
+[3.818290] (-) TimerEvent: {}
+[3.920053] (-) TimerEvent: {}
+[4.020627] (-) TimerEvent: {}
+[4.122364] (-) TimerEvent: {}
+[4.223767] (-) TimerEvent: {}
+[4.325892] (-) TimerEvent: {}
+[4.427047] (-) TimerEvent: {}
+[4.529562] (-) TimerEvent: {}
+[4.632990] (-) TimerEvent: {}
+[4.733507] (-) TimerEvent: {}
+[4.834286] (-) TimerEvent: {}
+[4.934927] (-) TimerEvent: {}
+[5.037297] (-) TimerEvent: {}
+[5.139920] (-) TimerEvent: {}
+[5.240385] (-) TimerEvent: {}
+[5.340911] (-) TimerEvent: {}
+[5.442014] (-) TimerEvent: {}
+[5.545902] (-) TimerEvent: {}
+[5.646715] (-) TimerEvent: {}
+[5.750270] (-) TimerEvent: {}
+[5.850746] (-) TimerEvent: {}
+[5.951215] (-) TimerEvent: {}
+[6.051616] (-) TimerEvent: {}
+[6.154045] (-) TimerEvent: {}
+[6.257895] (-) TimerEvent: {}
+[6.358545] (-) TimerEvent: {}
+[6.459943] (-) TimerEvent: {}
+[6.561932] (-) TimerEvent: {}
+[6.663385] (-) TimerEvent: {}
+[6.765958] (-) TimerEvent: {}
+[6.868083] (-) TimerEvent: {}
+[6.971602] (-) TimerEvent: {}
+[7.075230] (-) TimerEvent: {}
+[7.177640] (-) TimerEvent: {}
+[7.279133] (-) TimerEvent: {}
+[7.379594] (-) TimerEvent: {}
+[7.483845] (-) TimerEvent: {}
+[7.585229] (-) TimerEvent: {}
+[7.688224] (-) TimerEvent: {}
+[7.797924] (-) TimerEvent: {}
+[7.898612] (-) TimerEvent: {}
+[7.999042] (-) TimerEvent: {}
+[8.099338] (-) TimerEvent: {}
+[8.199750] (-) TimerEvent: {}
+[8.300175] (-) TimerEvent: {}
+[8.400601] (-) TimerEvent: {}
+[8.500893] (-) TimerEvent: {}
+[8.601190] (-) TimerEvent: {}
+[8.701622] (-) TimerEvent: {}
+[8.803014] (-) TimerEvent: {}
+[8.903571] (-) TimerEvent: {}
+[9.004083] (-) TimerEvent: {}
+[9.104445] (-) TimerEvent: {}
+[9.204945] (-) TimerEvent: {}
+[9.305355] (-) TimerEvent: {}
+[9.405750] (-) TimerEvent: {}
+[9.506020] (-) TimerEvent: {}
+[9.606317] (-) TimerEvent: {}
+[9.706640] (-) TimerEvent: {}
+[9.807215] (-) TimerEvent: {}
+[9.907543] (-) TimerEvent: {}
+[10.008098] (-) TimerEvent: {}
+[10.108545] (-) TimerEvent: {}
+[10.208869] (-) TimerEvent: {}
+[10.309302] (-) TimerEvent: {}
+[10.409675] (-) TimerEvent: {}
+[10.509975] (-) TimerEvent: {}
+[10.610303] (-) TimerEvent: {}
+[10.710693] (-) TimerEvent: {}
+[10.811098] (-) TimerEvent: {}
+[10.911448] (-) TimerEvent: {}
+[11.011895] (-) TimerEvent: {}
+[11.112205] (-) TimerEvent: {}
+[11.212497] (-) TimerEvent: {}
+[11.312776] (-) TimerEvent: {}
+[11.413051] (-) TimerEvent: {}
+[11.513374] (-) TimerEvent: {}
+[11.613738] (-) TimerEvent: {}
+[11.714068] (-) TimerEvent: {}
+[11.814427] (-) TimerEvent: {}
+[11.914695] (-) TimerEvent: {}
+[12.014967] (-) TimerEvent: {}
+[12.115190] (-) TimerEvent: {}
+[12.215440] (-) TimerEvent: {}
+[12.315775] (-) TimerEvent: {}
+[12.416109] (-) TimerEvent: {}
+[12.516392] (-) TimerEvent: {}
+[12.616694] (-) TimerEvent: {}
+[12.716992] (-) TimerEvent: {}
+[12.817281] (-) TimerEvent: {}
+[12.917595] (-) TimerEvent: {}
+[13.017972] (-) TimerEvent: {}
+[13.118306] (-) TimerEvent: {}
+[13.218582] (-) TimerEvent: {}
+[13.318869] (-) TimerEvent: {}
+[13.419158] (-) TimerEvent: {}
+[13.520078] (-) TimerEvent: {}
+[13.621281] (-) TimerEvent: {}
+[13.721724] (-) TimerEvent: {}
+[13.822024] (-) TimerEvent: {}
+[13.922326] (-) TimerEvent: {}
+[14.022631] (-) TimerEvent: {}
+[14.122941] (-) TimerEvent: {}
+[14.223295] (-) TimerEvent: {}
+[14.323716] (-) TimerEvent: {}
+[14.424120] (-) TimerEvent: {}
+[14.524495] (-) TimerEvent: {}
+[14.624777] (-) TimerEvent: {}
+[14.725161] (-) TimerEvent: {}
+[14.825466] (-) TimerEvent: {}
+[14.925796] (-) TimerEvent: {}
+[15.026176] (-) TimerEvent: {}
+[15.126547] (-) TimerEvent: {}
+[15.412392] (-) TimerEvent: {}
+[15.512816] (-) TimerEvent: {}
+[15.613207] (-) TimerEvent: {}
+[15.706217] (cpp_examples) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable server\x1b[0m\n'}
+[15.757743] (-) TimerEvent: {}
+[15.858509] (-) TimerEvent: {}
+[15.959730] (-) TimerEvent: {}
+[16.062951] (-) TimerEvent: {}
+[16.186559] (-) TimerEvent: {}
+[16.293935] (-) TimerEvent: {}
+[16.355890] (cpp_examples) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX executable pub_custom\x1b[0m\n'}
+[16.394799] (-) TimerEvent: {}
+[16.497899] (-) TimerEvent: {}
+[16.598380] (-) TimerEvent: {}
+[16.698867] (-) TimerEvent: {}
+[16.701683] (cpp_examples) StdoutLine: {'line': b'[ 55%] Built target server\n'}
+[16.756586] (cpp_examples) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/client.dir/src/client_example.cpp.o\x1b[0m\n'}
+[16.756932] (cpp_examples) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable pub_array\x1b[0m\n'}
+[16.800013] (-) TimerEvent: {}
+[16.835216] (cpp_examples) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX executable publisher\x1b[0m\n'}
+[16.900583] (-) TimerEvent: {}
+[16.944300] (cpp_examples) StdoutLine: {'line': b'[ 72%] Built target pub_custom\n'}
+[17.001924] (-) TimerEvent: {}
+[17.106918] (-) TimerEvent: {}
+[17.211057] (-) TimerEvent: {}
+[17.311714] (-) TimerEvent: {}
+[17.402101] (cpp_examples) StdoutLine: {'line': b'[ 72%] Built target publisher\n'}
+[17.411903] (-) TimerEvent: {}
+[17.444382] (cpp_examples) StdoutLine: {'line': b'[ 72%] Built target pub_array\n'}
+[17.512051] (-) TimerEvent: {}
+[17.613205] (-) TimerEvent: {}
+[17.713642] (-) TimerEvent: {}
+[17.814306] (-) TimerEvent: {}
+[17.915051] (-) TimerEvent: {}
+[18.016528] (-) TimerEvent: {}
+[18.117179] (-) TimerEvent: {}
+[18.217928] (-) TimerEvent: {}
+[18.318333] (-) TimerEvent: {}
+[18.419222] (-) TimerEvent: {}
+[18.519960] (-) TimerEvent: {}
+[18.621497] (-) TimerEvent: {}
+[18.722443] (-) TimerEvent: {}
+[18.823416] (-) TimerEvent: {}
+[18.926254] (-) TimerEvent: {}
+[19.027261] (-) TimerEvent: {}
+[19.127993] (-) TimerEvent: {}
+[19.228403] (-) TimerEvent: {}
+[19.329030] (-) TimerEvent: {}
+[19.430735] (-) TimerEvent: {}
+[19.541530] (-) TimerEvent: {}
+[19.643206] (-) TimerEvent: {}
+[19.744712] (-) TimerEvent: {}
+[19.845170] (-) TimerEvent: {}
+[19.945674] (-) TimerEvent: {}
+[19.999155] (cpp_examples) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX executable subscriber\x1b[0m\n'}
+[20.045865] (-) TimerEvent: {}
+[20.149008] (-) TimerEvent: {}
+[20.249608] (-) TimerEvent: {}
+[20.350754] (-) TimerEvent: {}
+[20.451299] (-) TimerEvent: {}
+[20.551879] (-) TimerEvent: {}
+[20.571694] (cpp_examples) StdoutLine: {'line': b'[ 77%] Built target subscriber\n'}
+[20.652001] (-) TimerEvent: {}
+[20.752442] (-) TimerEvent: {}
+[20.853315] (-) TimerEvent: {}
+[20.954093] (-) TimerEvent: {}
+[21.054871] (-) TimerEvent: {}
+[21.135366] (cpp_examples) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable sub_custom\x1b[0m\n'}
+[21.155033] (-) TimerEvent: {}
+[21.257721] (-) TimerEvent: {}
+[21.358481] (-) TimerEvent: {}
+[21.461750] (-) TimerEvent: {}
+[21.562254] (-) TimerEvent: {}
+[21.662651] (-) TimerEvent: {}
+[21.763162] (-) TimerEvent: {}
+[21.851963] (cpp_examples) StdoutLine: {'line': b'[ 83%] Built target sub_custom\n'}
+[21.863268] (-) TimerEvent: {}
+[21.963675] (-) TimerEvent: {}
+[22.064133] (-) TimerEvent: {}
+[22.164697] (-) TimerEvent: {}
+[22.266149] (-) TimerEvent: {}
+[22.368125] (-) TimerEvent: {}
+[22.383053] (cpp_examples) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking CXX executable client\x1b[0m\n'}
+[22.468125] (-) TimerEvent: {}
+[22.568539] (-) TimerEvent: {}
+[22.719883] (cpp_examples) StdoutLine: {'line': b'[ 88%] Built target client\n'}
+[22.720624] (-) TimerEvent: {}
+[22.778328] (cpp_examples) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX executable sub_array\x1b[0m\n'}
+[22.820751] (-) TimerEvent: {}
+[22.921352] (-) TimerEvent: {}
+[23.021800] (-) TimerEvent: {}
+[23.122279] (-) TimerEvent: {}
+[23.222874] (-) TimerEvent: {}
+[23.257321] (cpp_examples) StdoutLine: {'line': b'[ 94%] Built target sub_array\n'}
+[23.323025] (-) TimerEvent: {}
+[23.397868] (cpp_examples) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable pubsub\x1b[0m\n'}
+[23.423117] (-) TimerEvent: {}
+[23.523738] (-) TimerEvent: {}
+[23.624737] (-) TimerEvent: {}
+[23.725229] (-) TimerEvent: {}
+[23.779408] (cpp_examples) StdoutLine: {'line': b'[100%] Built target pubsub\n'}
+[23.791575] (cpp_examples) CommandEnded: {'returncode': 0}
+[23.792445] (cpp_examples) JobProgress: {'identifier': 'cpp_examples', 'progress': 'install'}
+[23.792641] (cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples'], 'cwd': '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'astrolau'), ('LC_TIME', 'es_BO.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('EMULATOR', '/home/astrolau/Android/Sdk/tools/emulator'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/astrolau'), ('OLDPWD', '/home/astrolau/Documents/ROBOTICS/test_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_BO.UTF-8'), ('MANAGERPID', '1753'), ('AVD', 'AstrobeeAndroidSim'), ('SYSTEMD_EXEC_PID', '2117'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4092'), ('DEBUGINFOD_URLS', 'https://debuginfod.ubuntu.com'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'astrolau'), ('JOURNAL_STREAM', '8:18817'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'astrolau'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/astrolau/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/astrolau-Predator-PT314-51s:@/tmp/.ICE-unix/1911,unix/astrolau-Predator-PT314-51s:/tmp/.ICE-unix/1911'), ('INVOCATION_ID', '50501c2014c740328ca949789a011be9'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_BO.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'es_BO.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4FFIB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_BO.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:e3272e46-0353-4c8b-9415-61b14524d154'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'es_BO.UTF-8'), ('LC_IDENTIFICATION', 'es_BO.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_BO.UTF-8'), ('LC_PAPER', 'es_BO.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble'), ('ANDROID_PATH', '/home/astrolau/astrobee_android')]), 'shell': False}
+[23.800038] (cpp_examples) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[23.800426] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/publisher\n'}
+[23.801270] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/publisher" to ""\n'}
+[23.801413] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/subscriber\n'}
+[23.803119] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/subscriber" to ""\n'}
+[23.803196] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pubsub\n'}
+[23.805263] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pubsub" to ""\n'}
+[23.805354] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_array\n'}
+[23.805860] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_array" to ""\n'}
+[23.805916] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_array\n'}
+[23.808248] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_array" to ""\n'}
+[23.808375] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_custom\n'}
+[23.809250] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_custom" to ""\n'}
+[23.809344] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_custom\n'}
+[23.811062] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_custom" to ""\n'}
+[23.811153] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/server\n'}
+[23.811623] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/server" to ""\n'}
+[23.811719] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/client\n'}
+[23.812709] (cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/client" to ""\n'}
+[23.812814] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch\n'}
+[23.812886] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_arrays_launch.py\n'}
+[23.813348] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_launch.py\n'}
+[23.813450] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_custom_launch.py\n'}
+[23.813615] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/package_run_dependencies/cpp_examples\n'}
+[23.813712] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/parent_prefix_path/cpp_examples\n'}
+[23.813812] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/ament_prefix_path.sh\n'}
+[23.813964] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/ament_prefix_path.dsv\n'}
+[23.814032] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/path.sh\n'}
+[23.814176] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/path.dsv\n'}
+[23.814249] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.bash\n'}
+[23.814317] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.sh\n'}
+[23.814536] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.zsh\n'}
+[23.814607] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.dsv\n'}
+[23.814676] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/package.dsv\n'}
+[23.814766] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/packages/cpp_examples\n'}
+[23.814854] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/cmake/cpp_examplesConfig.cmake\n'}
+[23.814936] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/cmake/cpp_examplesConfig-version.cmake\n'}
+[23.815050] (cpp_examples) StdoutLine: {'line': b'-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/package.xml\n'}
+[23.816847] (cpp_examples) CommandEnded: {'returncode': 0}
+[23.825414] (-) TimerEvent: {}
+[23.827075] (cpp_examples) JobEnded: {'identifier': 'cpp_examples', 'rc': 0}
+[23.827533] (-) EventReactorShutdown: {}

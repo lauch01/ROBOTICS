@@ -1,0 +1,27 @@
+[0.008s] Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces -- -j8 -l8
+[0.024s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.111s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.163s] -- Added test 'lint_cmake' to check CMake code style
+[0.163s] -- Added test 'xmllint' to check XML markup files
+[0.164s] -- Configuring done
+[0.166s] -- Generating done
+[0.167s] -- Build files have been written to: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces
+[0.180s] Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces -- -j8 -l8
+[0.186s] Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces
+[0.191s] -- Install configuration: ""
+[0.191s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ament_index/resource_index/package_run_dependencies/ucbimt_interfaces
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ament_index/resource_index/parent_prefix_path/ucbimt_interfaces
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/ament_prefix_path.sh
+[0.191s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/ament_prefix_path.dsv
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/path.sh
+[0.191s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/path.dsv
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.bash
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.sh
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.zsh
+[0.191s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.dsv
+[0.191s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/package.dsv
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ament_index/resource_index/packages/ucbimt_interfaces
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/cmake/ucbimt_interfacesConfig.cmake
+[0.191s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/cmake/ucbimt_interfacesConfig-version.cmake
+[0.192s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/package.xml
+[0.193s] Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces

@@ -1,0 +1,61 @@
+[0.409s] Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/src/py_pubsub1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub1 build --build-base /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build install --record /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/install.log --single-version-externally-managed install_data
+[0.563s] running egg_info
+[0.563s] creating ../../build/py_pubsub1/py_pubsub1.egg-info
+[0.563s] writing ../../build/py_pubsub1/py_pubsub1.egg-info/PKG-INFO
+[0.563s] writing dependency_links to ../../build/py_pubsub1/py_pubsub1.egg-info/dependency_links.txt
+[0.563s] writing entry points to ../../build/py_pubsub1/py_pubsub1.egg-info/entry_points.txt
+[0.563s] writing requirements to ../../build/py_pubsub1/py_pubsub1.egg-info/requires.txt
+[0.563s] writing top-level names to ../../build/py_pubsub1/py_pubsub1.egg-info/top_level.txt
+[0.564s] writing manifest file '../../build/py_pubsub1/py_pubsub1.egg-info/SOURCES.txt'
+[0.565s] reading manifest file '../../build/py_pubsub1/py_pubsub1.egg-info/SOURCES.txt'
+[0.565s] adding license file 'LICENSE'
+[0.565s] writing manifest file '../../build/py_pubsub1/py_pubsub1.egg-info/SOURCES.txt'
+[0.565s] running build
+[0.565s] running build_py
+[0.565s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build
+[0.565s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib
+[0.565s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.565s] copying py_pubsub1/__init__.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.565s] copying py_pubsub1/client.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.565s] copying py_pubsub1/server.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.566s] copying py_pubsub1/pub_ang.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.566s] copying py_pubsub1/sub_ang.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.566s] copying py_pubsub1/sus.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.566s] copying py_pubsub1/pub_sus.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.566s] copying py_pubsub1/pub.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1
+[0.566s] running install
+[0.566s] running install_lib
+[0.566s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.566s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/__init__.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/client.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/server.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/pub_ang.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/sub_ang.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/sus.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/pub_sus.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] copying /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build/lib/py_pubsub1/pub.py -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1
+[0.567s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/__init__.py to __init__.cpython-310.pyc
+[0.567s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/client.py to client.cpython-310.pyc
+[0.567s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/server.py to server.cpython-310.pyc
+[0.568s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/pub_ang.py to pub_ang.cpython-310.pyc
+[0.568s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/sub_ang.py to sub_ang.cpython-310.pyc
+[0.568s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/sus.py to sus.cpython-310.pyc
+[0.568s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/pub_sus.py to pub_sus.cpython-310.pyc
+[0.568s] byte-compiling /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1/pub.py to pub.cpython-310.pyc
+[0.569s] running install_data
+[0.569s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/share/ament_index
+[0.569s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/share/ament_index/resource_index
+[0.569s] creating /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/share/ament_index/resource_index/packages
+[0.569s] copying resource/py_pubsub1 -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/share/ament_index/resource_index/packages
+[0.569s] copying package.xml -> /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/share/py_pubsub1
+[0.569s] running install_egg_info
+[0.570s] Copying ../../build/py_pubsub1/py_pubsub1.egg-info to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages/py_pubsub1-0.0.0-py3.10.egg-info
+[0.571s] running install_scripts
+[0.584s] Installing client script to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/py_pubsub1
+[0.585s] Installing publicador script to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/py_pubsub1
+[0.585s] Installing publicadorcito script to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/py_pubsub1
+[0.585s] Installing server script to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/py_pubsub1
+[0.585s] Installing suscriptor script to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/py_pubsub1
+[0.585s] Installing suscriptorcito script to /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/py_pubsub1
+[0.585s] writing list of installed files to '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/install.log'
+[0.606s] Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/src/py_pubsub1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub1 build --build-base /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/build install --record /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/py_pubsub1/install.log --single-version-externally-managed install_data

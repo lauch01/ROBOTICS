@@ -1,0 +1,4 @@
+/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface/rosidl_adapter/custom_interface:msg/Num.idl
+/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface/rosidl_adapter/custom_interface:msg/Sphere.idl
+/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface/rosidl_adapter/custom_interface:srv/AddThreeInts.idl
+/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface/rosidl_adapter/custom_interface:srv/GetPosition.idl

@@ -1,0 +1,4 @@
+Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces -- -j8 -l8
+Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces -- -j8 -l8
+Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces
+Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces

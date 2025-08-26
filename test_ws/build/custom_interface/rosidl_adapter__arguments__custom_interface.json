@@ -1,0 +1,9 @@
+{
+  "package_name": "custom_interface",
+  "non_idl_tuples": [
+    "/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/custom_interface:msg/Num.msg",
+    "/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/custom_interface:msg/Sphere.msg",
+    "/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/custom_interface:srv/AddThreeInts.srv",
+    "/home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/custom_interface:srv/GetPosition.srv"
+  ]
+}

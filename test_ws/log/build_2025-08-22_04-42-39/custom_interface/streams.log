@@ -1,0 +1,338 @@
+[0.010s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/custom_interface -DCMAKE_INSTALL_PREFIX=/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface
+[0.060s] -- The C compiler identification is GNU 11.4.0
+[0.108s] -- The CXX compiler identification is GNU 11.4.0
+[0.118s] -- Detecting C compiler ABI info
+[0.193s] -- Detecting C compiler ABI info - done
+[0.198s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.198s] -- Detecting C compile features
+[0.198s] -- Detecting C compile features - done
+[0.200s] -- Detecting CXX compiler ABI info
+[0.274s] -- Detecting CXX compiler ABI info - done
+[0.279s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.279s] -- Detecting CXX compile features
+[0.279s] -- Detecting CXX compile features - done
+[0.281s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.425s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.499s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.541s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.546s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.559s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.570s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.585s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.621s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.878s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.220s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.359s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.378s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.380s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.404s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.405s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.405s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.405s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.422s] -- Found PythonExtra: .so  
+[1.468s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.482s] -- Added test 'lint_cmake' to check CMake code style
+[1.483s] -- Added test 'xmllint' to check XML markup files
+[1.485s] -- Configuring done
+[1.514s] -- Generating done
+[1.523s] -- Build files have been written to: /home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface
+[1.531s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/astrolau/Documents/ROBOTICS/test_ws/src/ros2_tutorials/custom_interface -DCMAKE_INSTALL_PREFIX=/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface
+[1.533s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface -- -j8 -l8
+[1.571s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.579s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.590s] [  3%] Built target ament_cmake_python_copy_custom_interface
+[1.878s] running egg_info
+[1.879s] creating custom_interface.egg-info
+[1.879s] writing custom_interface.egg-info/PKG-INFO
+[1.879s] writing dependency_links to custom_interface.egg-info/dependency_links.txt
+[1.879s] writing top-level names to custom_interface.egg-info/top_level.txt
+[1.879s] writing manifest file 'custom_interface.egg-info/SOURCES.txt'
+[1.881s] reading manifest file 'custom_interface.egg-info/SOURCES.txt'
+[1.882s] writing manifest file 'custom_interface.egg-info/SOURCES.txt'
+[1.919s] [  3%] Built target ament_cmake_python_build_custom_interface_egg
+[2.004s] [  3%] Built target custom_interface__cpp
+[2.016s] [  5%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.016s] [  9%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.016s] [  9%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.204s] [ 12%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/msg/detail/num__functions.c.o[0m
+[2.204s] [ 12%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/srv/detail/add_three_ints__functions.c.o[0m
+[2.204s] [ 14%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/srv/detail/get_position__functions.c.o[0m
+[2.205s] [ 16%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/msg/detail/sphere__functions.c.o[0m
+[2.300s] [ 18%] [32m[1mLinking C shared library libcustom_interface__rosidl_generator_c.so[0m
+[2.344s] [ 18%] Built target custom_interface__rosidl_generator_c
+[2.355s] [ 21%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.358s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.363s] [ 23%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.434s] [ 25%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interface/msg/sphere__type_support.cpp.o[0m
+[2.438s] [ 27%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interface/srv/add_three_ints__type_support.cpp.o[0m
+[2.445s] [ 29%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interface/msg/num__type_support.cpp.o[0m
+[2.615s] [ 30%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interface/msg/detail/num__type_support.cpp.o[0m
+[2.666s] [ 32%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interface/msg/detail/dds_fastrtps/num__type_support.cpp.o[0m
+[2.924s] [ 34%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interface/msg/detail/dds_fastrtps/sphere__type_support.cpp.o[0m
+[2.947s] [ 36%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interface/msg/detail/sphere__type_support.cpp.o[0m
+[3.000s] [ 38%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interface/srv/get_position__type_support.cpp.o[0m
+[3.027s] [ 40%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interface/msg/num__type_support.cpp.o[0m
+[3.109s] [ 41%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interface/msg/sphere__type_support.cpp.o[0m
+[3.212s] [ 43%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interface/srv/add_three_ints__type_support.cpp.o[0m
+[3.284s] [ 45%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interface/msg/detail/num__type_support.c.o[0m
+[3.284s] [ 47%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interface/srv/get_position__type_support.cpp.o[0m
+[3.324s] [ 49%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interface/srv/detail/add_three_ints__type_support.cpp.o[0m
+[3.324s] [ 50%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interface/msg/detail/num__type_support_c.cpp.o[0m
+[3.345s] [ 52%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_c.so[0m
+[3.348s] [ 54%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interface/msg/detail/sphere__type_support.c.o[0m
+[3.432s] [ 56%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interface/srv/detail/add_three_ints__type_support.c.o[0m
+[3.486s] [ 56%] Built target custom_interface__rosidl_typesupport_c
+[3.505s] [ 58%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interface/srv/detail/get_position__type_support.cpp.o[0m
+[3.523s] [ 61%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interface/msg/detail/sphere__type_support_c.cpp.o[0m
+[3.524s] [ 61%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interface/srv/detail/get_position__type_support.c.o[0m
+[3.573s] [ 63%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_cpp.so[0m
+[3.623s] [ 65%] [32m[1mLinking C shared library libcustom_interface__rosidl_typesupport_introspection_c.so[0m
+[3.683s] [ 65%] Built target custom_interface__rosidl_typesupport_introspection_c
+[3.693s] [ 65%] Built target custom_interface__rosidl_typesupport_cpp
+[3.695s] [ 67%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interface/srv/detail/dds_fastrtps/add_three_ints__type_support.cpp.o[0m
+[3.726s] [ 69%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interface/srv/detail/dds_fastrtps/get_position__type_support.cpp.o[0m
+[3.812s] [ 70%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interface/srv/detail/add_three_ints__type_support_c.cpp.o[0m
+[3.894s] [ 72%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interface/srv/detail/get_position__type_support_c.cpp.o[0m
+[4.152s] [ 74%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_introspection_cpp.so[0m
+[4.302s] [ 74%] Built target custom_interface__rosidl_typesupport_introspection_cpp
+[4.358s] [ 76%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.378s] [ 78%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_fastrtps_c.so[0m
+[4.495s] [ 78%] Built target custom_interface__rosidl_typesupport_fastrtps_cpp
+[4.516s] [ 78%] Built target custom_interface__rosidl_typesupport_fastrtps_c
+[4.540s] [ 78%] Built target custom_interface
+[4.562s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.110s] [ 80%] Built target custom_interface__py
+[5.126s] [ 87%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_py.dir/rosidl_generator_py/custom_interface/msg/_num_s.c.o[0m
+[5.126s] [ 87%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_py.dir/rosidl_generator_py/custom_interface/srv/_add_three_ints_s.c.o[0m
+[5.126s] [ 87%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_py.dir/rosidl_generator_py/custom_interface/srv/_get_position_s.c.o[0m
+[5.126s] [ 87%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_py.dir/rosidl_generator_py/custom_interface/msg/_sphere_s.c.o[0m
+[5.268s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/custom_interface/libcustom_interface__rosidl_generator_py.so[0m
+[5.303s] [ 89%] Built target custom_interface__rosidl_generator_py
+[5.317s] [ 94%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/custom_interface/_custom_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.317s] [ 94%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/custom_interface/_custom_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.317s] [ 94%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/custom_interface/_custom_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[5.420s] [100%] [32m[1mLinking C shared library rosidl_generator_py/custom_interface/custom_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.421s] [100%] [32m[1mLinking C shared library rosidl_generator_py/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.421s] [100%] [32m[1mLinking C shared library rosidl_generator_py/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.459s] [100%] Built target custom_interface__rosidl_typesupport_introspection_c__pyext
+[5.459s] [100%] Built target custom_interface__rosidl_typesupport_c__pyext
+[5.459s] [100%] Built target custom_interface__rosidl_typesupport_fastrtps_c__pyext
+[5.470s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface -- -j8 -l8
+[5.478s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface
+[5.484s] -- Install configuration: ""
+[5.484s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/rosidl_interfaces/custom_interface
+[5.484s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface
+[5.484s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg
+[5.484s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/num.h
+[5.484s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__struct.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__functions.c
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__functions.c
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__functions.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__struct.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__functions.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_generator_c__visibility_control.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/sphere.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/add_three_ints.h
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__functions.c
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__functions.c
+[5.485s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__struct.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__struct.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__functions.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__functions.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/get_position.h
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/library_path.sh
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/library_path.dsv
+[5.486s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_c.so
+[5.486s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_c.so" to ""
+[5.486s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface
+[5.487s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg
+[5.487s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.487s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail
+[5.487s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_fastrtps_c.h
+[5.487s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_fastrtps_c.h
+[5.487s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv
+[5.487s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail
+[5.487s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_fastrtps_c.h
+[5.487s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_c.h
+[5.487s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_c.so
+[5.487s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[5.487s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface
+[5.487s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/num.hpp
+[5.488s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__traits.hpp
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__builder.hpp
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__builder.hpp
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__struct.hpp
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__struct.hpp
+[5.488s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__traits.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/sphere.hpp
+[5.489s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/add_three_ints.hpp
+[5.489s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__struct.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__builder.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__builder.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__traits.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__struct.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__traits.hpp
+[5.489s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/get_position.hpp
+[5.489s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_fastrtps_cpp.hpp
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/dds_fastrtps
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_fastrtps_cpp.hpp
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/dds_fastrtps
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_cpp.so
+[5.490s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg
+[5.490s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail
+[5.490s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.c
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.c
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_introspection_c.h
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_introspection_c.h
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.491s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv
+[5.491s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_introspection_c.h
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.c
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.c
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_introspection_c.h
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_c.so
+[5.491s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_c.so" to ""
+[5.491s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_c.so
+[5.491s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_c.so" to ""
+[5.492s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface
+[5.492s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg
+[5.492s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__rosidl_typesupport_introspection_cpp.hpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/sphere__type_support.cpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/num__type_support.cpp
+[5.492s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv
+[5.492s] -- Up-to-date: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__rosidl_typesupport_introspection_cpp.hpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__type_support.cpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/add_three_ints__rosidl_typesupport_introspection_cpp.hpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/include/custom_interface/custom_interface/srv/detail/get_position__type_support.cpp
+[5.492s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_cpp.so
+[5.493s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_cpp.so
+[5.493s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_cpp.so" to ""
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/pythonpath.sh
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/pythonpath.dsv
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/PKG-INFO
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/top_level.txt
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/dependency_links.txt
+[5.493s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface-0.0.0-py3.10.egg-info/SOURCES.txt
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_introspection_c.c
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/__init__.py
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/__init__.py
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_sphere_s.c
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_num.py
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_num_s.c
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_sphere.py
+[5.494s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_c.c
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_get_position_s.c
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_get_position.py
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/__init__.py
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_add_three_ints.py
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_add_three_ints_s.c
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.495s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/libcustom_interface__rosidl_generator_py.so
+[5.525s] Listing '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface'...
+[5.525s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/__init__.py'...
+[5.525s] Listing '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg'...
+[5.525s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/__init__.py'...
+[5.526s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_num.py'...
+[5.526s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/msg/_sphere.py'...
+[5.526s] Listing '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv'...
+[5.526s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/__init__.py'...
+[5.526s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_add_three_ints.py'...
+[5.526s] Compiling '/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/srv/_get_position.py'...
+[5.531s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.531s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.531s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.532s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.532s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.532s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/local/lib/python3.10/dist-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.532s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_py.so
+[5.532s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_py.so" to ""
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Num.idl
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Sphere.idl
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts.idl
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition.idl
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Num.msg
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/msg/Sphere.msg
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts.srv
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts_Request.msg
+[5.533s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/AddThreeInts_Response.msg
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition.srv
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition_Request.msg
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/srv/GetPosition_Response.msg
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/package_run_dependencies/custom_interface
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/parent_prefix_path/custom_interface
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/ament_prefix_path.sh
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/ament_prefix_path.dsv
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/path.sh
+[5.534s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/environment/path.dsv
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.bash
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.sh
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.zsh
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/local_setup.dsv
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/package.dsv
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/ament_index/resource_index/packages/custom_interface
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cExport.cmake
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cExport-noconfig.cmake
+[5.535s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cppExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cExport-noconfig.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cppExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cppExport.cmake
+[5.536s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_pyExport.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_pyExport-noconfig.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_targets-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interfaceConfig.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/cmake/custom_interfaceConfig-version.cmake
+[5.537s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/custom_interface/share/custom_interface/package.xml
+[5.539s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/test_ws/build/custom_interface

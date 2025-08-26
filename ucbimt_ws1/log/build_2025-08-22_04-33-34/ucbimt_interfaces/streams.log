@@ -1,0 +1,42 @@
+[0.007s] Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/src/ucbimt_interfaces -DCMAKE_INSTALL_PREFIX=/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces
+[0.090s] -- The C compiler identification is GNU 11.4.0
+[0.175s] -- The CXX compiler identification is GNU 11.4.0
+[0.182s] -- Detecting C compiler ABI info
+[0.231s] -- Detecting C compiler ABI info - done
+[0.238s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.238s] -- Detecting C compile features
+[0.238s] -- Detecting C compile features - done
+[0.241s] -- Detecting CXX compiler ABI info
+[0.298s] -- Detecting CXX compiler ABI info - done
+[0.303s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.303s] -- Detecting CXX compile features
+[0.303s] -- Detecting CXX compile features - done
+[0.305s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.412s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.495s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.557s] -- Added test 'lint_cmake' to check CMake code style
+[0.558s] -- Added test 'xmllint' to check XML markup files
+[0.560s] -- Configuring done
+[0.562s] -- Generating done
+[0.564s] -- Build files have been written to: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces
+[0.569s] Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/src/ucbimt_interfaces -DCMAKE_INSTALL_PREFIX=/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces
+[0.570s] Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces -- -j8 -l8
+[0.594s] Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces -- -j8 -l8
+[0.600s] Invoking command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces
+[0.605s] -- Install configuration: ""
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ament_index/resource_index/package_run_dependencies/ucbimt_interfaces
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ament_index/resource_index/parent_prefix_path/ucbimt_interfaces
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/ament_prefix_path.sh
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/ament_prefix_path.dsv
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/path.sh
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/environment/path.dsv
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.bash
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.sh
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.zsh
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/local_setup.dsv
+[0.605s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/package.dsv
+[0.606s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ament_index/resource_index/packages/ucbimt_interfaces
+[0.606s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/cmake/ucbimt_interfacesConfig.cmake
+[0.606s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/cmake/ucbimt_interfacesConfig-version.cmake
+[0.606s] -- Installing: /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/ucbimt_interfaces/share/ucbimt_interfaces/package.xml
+[0.607s] Invoked command in '/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/ucbimt_ws1/build/ucbimt_interfaces

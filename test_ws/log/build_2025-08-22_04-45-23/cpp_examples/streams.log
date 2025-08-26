@@ -1,0 +1,69 @@
+[0.015s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples -- -j8 -l8
+[0.099s] [  5%] [32mBuilding CXX object CMakeFiles/pubsub.dir/src/pubsub.cpp.o[0m
+[0.101s] [ 11%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/sub.cpp.o[0m
+[0.103s] [ 16%] [32mBuilding CXX object CMakeFiles/pub_array.dir/src/pub_int_array.cpp.o[0m
+[0.104s] [ 22%] [32mBuilding CXX object CMakeFiles/sub_custom.dir/src/custom_msg_sub.cpp.o[0m
+[0.105s] [ 27%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/pub.cpp.o[0m
+[0.110s] [ 33%] [32mBuilding CXX object CMakeFiles/sub_array.dir/src/sub_int_array.cpp.o[0m
+[0.122s] [ 38%] [32mBuilding CXX object CMakeFiles/pub_custom.dir/src/custom_msg_pub.cpp.o[0m
+[0.131s] [ 44%] [32mBuilding CXX object CMakeFiles/server.dir/src/service_example.cpp.o[0m
+[15.732s] [ 50%] [32m[1mLinking CXX executable server[0m
+[16.356s] [ 55%] [32m[1mLinking CXX executable pub_custom[0m
+[16.703s] [ 55%] Built target server
+[16.756s] [ 61%] [32mBuilding CXX object CMakeFiles/client.dir/src/client_example.cpp.o[0m
+[16.757s] [ 66%] [32m[1mLinking CXX executable pub_array[0m
+[16.835s] [ 72%] [32m[1mLinking CXX executable publisher[0m
+[16.945s] [ 72%] Built target pub_custom
+[17.402s] [ 72%] Built target publisher
+[17.444s] [ 72%] Built target pub_array
+[19.999s] [ 77%] [32m[1mLinking CXX executable subscriber[0m
+[20.571s] [ 77%] Built target subscriber
+[21.135s] [ 83%] [32m[1mLinking CXX executable sub_custom[0m
+[21.852s] [ 83%] Built target sub_custom
+[22.383s] [ 88%] [32m[1mLinking CXX executable client[0m
+[22.720s] [ 88%] Built target client
+[22.778s] [ 94%] [32m[1mLinking CXX executable sub_array[0m
+[23.257s] [ 94%] Built target sub_array
+[23.398s] [100%] [32m[1mLinking CXX executable pubsub[0m
+[23.779s] [100%] Built target pubsub
+[23.791s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples -- -j8 -l8
+[23.793s] Invoking command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples
+[23.800s] -- Install configuration: ""
+[23.800s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/publisher
+[23.801s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/publisher" to ""
+[23.801s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/subscriber
+[23.803s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/subscriber" to ""
+[23.803s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pubsub
+[23.805s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pubsub" to ""
+[23.805s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_array
+[23.805s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_array" to ""
+[23.805s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_array
+[23.808s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_array" to ""
+[23.808s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_custom
+[23.809s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_custom" to ""
+[23.809s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_custom
+[23.811s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_custom" to ""
+[23.811s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/server
+[23.811s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/server" to ""
+[23.811s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/client
+[23.812s] -- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/client" to ""
+[23.812s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch
+[23.812s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_arrays_launch.py
+[23.813s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_launch.py
+[23.813s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_custom_launch.py
+[23.813s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/package_run_dependencies/cpp_examples
+[23.813s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/parent_prefix_path/cpp_examples
+[23.813s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/ament_prefix_path.sh
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/ament_prefix_path.dsv
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/path.sh
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/path.dsv
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.bash
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.sh
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.zsh
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.dsv
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/package.dsv
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/packages/cpp_examples
+[23.814s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/cmake/cpp_examplesConfig.cmake
+[23.815s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/cmake/cpp_examplesConfig-version.cmake
+[23.815s] -- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/package.xml
+[23.817s] Invoked command in '/home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/astrolau/Documents/ROBOTICS/ucbimt_ws1/install/py_pubsub1:/opt/ros/humble DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/astrolau/Documents/ROBOTICS/test_ws/build/cpp_examples

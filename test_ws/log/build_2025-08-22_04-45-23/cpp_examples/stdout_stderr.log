@@ -1,0 +1,65 @@
+[  5%] [32mBuilding CXX object CMakeFiles/pubsub.dir/src/pubsub.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/sub.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/pub_array.dir/src/pub_int_array.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/sub_custom.dir/src/custom_msg_sub.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/pub.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/sub_array.dir/src/sub_int_array.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/pub_custom.dir/src/custom_msg_pub.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/server.dir/src/service_example.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable server[0m
+[ 55%] [32m[1mLinking CXX executable pub_custom[0m
+[ 55%] Built target server
+[ 61%] [32mBuilding CXX object CMakeFiles/client.dir/src/client_example.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable pub_array[0m
+[ 72%] [32m[1mLinking CXX executable publisher[0m
+[ 72%] Built target pub_custom
+[ 72%] Built target publisher
+[ 72%] Built target pub_array
+[ 77%] [32m[1mLinking CXX executable subscriber[0m
+[ 77%] Built target subscriber
+[ 83%] [32m[1mLinking CXX executable sub_custom[0m
+[ 83%] Built target sub_custom
+[ 88%] [32m[1mLinking CXX executable client[0m
+[ 88%] Built target client
+[ 94%] [32m[1mLinking CXX executable sub_array[0m
+[ 94%] Built target sub_array
+[100%] [32m[1mLinking CXX executable pubsub[0m
+[100%] Built target pubsub
+-- Install configuration: ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/publisher
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/publisher" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/subscriber
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/subscriber" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pubsub
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pubsub" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_array
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_array" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_array
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_array" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_custom
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/pub_custom" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_custom
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/sub_custom" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/server
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/server" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/client
+-- Set runtime path of "/home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/lib/cpp_examples/client" to ""
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_arrays_launch.py
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_launch.py
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/launch/pubsub_custom_launch.py
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/package_run_dependencies/cpp_examples
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/parent_prefix_path/cpp_examples
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/ament_prefix_path.sh
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/ament_prefix_path.dsv
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/path.sh
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/environment/path.dsv
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.bash
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.sh
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.zsh
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/local_setup.dsv
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/package.dsv
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/ament_index/resource_index/packages/cpp_examples
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/cmake/cpp_examplesConfig.cmake
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/cmake/cpp_examplesConfig-version.cmake
+-- Installing: /home/astrolau/Documents/ROBOTICS/test_ws/install/cpp_examples/share/cpp_examples/package.xml
